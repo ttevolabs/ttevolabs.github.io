@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wordring.game",
+      "sha256_cert_fingerprints": [
+        "32:25:E5:F8:A0:11:CE:64:13:A1:DD:DA:FD:75:27:F3:EB:8B:CC:54:84:EE:63:F4:22:88:E4:17:78:DA:2A:E1"
+      ]
+    }
+  }
+]
